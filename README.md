@@ -96,10 +96,10 @@ variables (see `config.py`). The default model paths are:
 | `UPDRS_MODEL_PATH` | `models/dit.pth` |
 | `UPDRS_VAE_MODEL_PATH` | `models/vae.pth` |
 | `UPDRS_STATS_PATH` | `models/stats.pth` |
-| `UPDRS_GEN_OUTPUT_PATH` | `generated_data/generated_gait_updrs_dit_h3d.npy` |
+| `UPDRS_GEN_OUTPUT_PATH` | `generated_data/generated_gait_updrs_dit.npy` |
 
-The CARE-PD cohort pkl files must be preprocessed to the fixed subject splits
-(`*_fixed.pkl`) expected by `preprocessing/splits.py`.
+The fixed subject-level train/eval splits are read in place from the CARE-PD
+dataset's `folds/UPDRS_Datasets/*_fixed.pkl` files by `preprocessing/splits.py`.
 
 ## Pipeline
 
